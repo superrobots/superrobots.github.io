@@ -1,7 +1,114 @@
 {
-  "editionDate": "2026-11-25",
-  "featuredId": "xpeng-iron-retail-training",
+  "editionDate": "2026-12-04",
+  "featuredId": "xiaomi-robotics-u1",
   "stories": [
+    {
+      "id": "maoming-robot-training-data",
+      "category": "Real-world robots",
+      "location": "Maoming, Guangdong",
+      "date": "2026-12-04",
+      "dateLabel": "Reported",
+      "briefPublished": "2026-12-04",
+      "title": "Inside Maoming’s training-data factory, people guide robots through everyday tasks",
+      "summary": "Nanfang Daily visited a Guangdong facility where operators guide robots through tasks such as serving food and sorting parts to record training examples.",
+      "paragraphs": [
+        "Nanfang Daily reported on December 4 from a facility in Maoming where operators use headsets and handheld controllers to guide robots through tasks such as carrying water and sorting parts. Staff label and check the recorded examples before the data goes to companies training robot models.",
+        "The newspaper reported that the facility began operating in May and uses 149 robots to collect data. An executive interviewed by the paper said the site had produced more than 16,000 hours of usable data.",
+        "Every recording takes setup and reset time. Operators put the objects and robot arms back into position between attempts. Moving a robot to a new station can require another round of calibration."
+      ],
+      "source": {
+        "name": "Nanfang Daily",
+        "type": "Chinese on-site reporting",
+        "url": "https://epaper.nfnews.com/nfdaily/html/202612/04/content_10187985.html?origin=4",
+        "language": "Chinese",
+        "published": "2026-12-04"
+      },
+      "image": {
+        "src": "assets/robotics-editorial.svg",
+        "alt": "Illustration of a humanoid robot on a platform beside abstract buildings",
+        "caption": "SuperRobots editorial illustration of a humanoid robot.",
+        "credit": "SuperRobots",
+        "creditUrl": "https://superrobots.org/",
+        "sourceUrl": "https://superrobots.org/assets/robotics-editorial.svg",
+        "width": 900,
+        "height": 520,
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "xiaomi-robotics-u1",
+      "category": "Embodied AI",
+      "location": "China",
+      "date": "2026-12-02",
+      "dateLabel": "Released",
+      "briefPublished": "2026-12-04",
+      "title": "Xiaomi releases U1 to edit robot training images across three cameras",
+      "summary": "Xiaomi Robotics released model weights and code that can edit images from a robot’s head and wrist cameras together, giving researchers more visual variations of a recorded task.",
+      "paragraphs": [
+        "Xiaomi Robotics released its U1 model, weights, code, and technical report on December 2. A text instruction can change lighting, move an object, or replace a background across images from the head camera and both wrist cameras.",
+        "In one training experiment, the researchers changed tablecloths, lighting, and clutter while keeping the robot and task objects in place. This let them reuse the recorded robot actions with the edited images.",
+        "The team reported that success in unfamiliar visual conditions rose from 5 of 45 attempts to 37 of 45 after training with the edited examples. The test covered five two-arm tasks, including packing fruit and shelving a book. The figures describe Xiaomi’s experiment with those tasks and conditions."
+      ],
+      "source": {
+        "name": "IT Home",
+        "type": "Chinese technology report",
+        "url": "https://m.ithome.com/html/1035837.htm",
+        "language": "Chinese",
+        "published": "2026-12-02"
+      },
+      "additionalSource": {
+        "name": "Xiaomi Robotics release and test results",
+        "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1"
+      },
+      "image": {
+        "src": "assets/robotics-editorial.svg",
+        "alt": "Illustration of a humanoid robot on a platform beside abstract buildings",
+        "caption": "SuperRobots editorial illustration of a humanoid robot.",
+        "credit": "SuperRobots",
+        "creditUrl": "https://superrobots.org/",
+        "sourceUrl": "https://superrobots.org/assets/robotics-editorial.svg",
+        "width": 900,
+        "height": 520,
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "miit-humanoid-standards-consultation",
+      "category": "Industry",
+      "location": "China",
+      "date": "2026-12-02",
+      "dateLabel": "Announced",
+      "briefPublished": "2026-12-04",
+      "title": "China seeks feedback on nine proposed humanoid robot standards projects",
+      "summary": "The Ministry of Industry and Information Technology opened a consultation on projects to develop mandatory national standards for humanoid robots, including electrical safety, mechanical safety, and ethical design.",
+      "paragraphs": [
+        "China’s Ministry of Industry and Information Technology published a notice on December 2 seeking feedback on nine proposed standards projects. The subjects include electrical and mechanical safety and the handling of sensitive personal information.",
+        "Xinhua reported that the ethical-design proposal covers how robots identify themselves to people, how users can turn off emotional interaction modes, and how manufacturers handle personal data over a robot’s lifetime.",
+        "The consultation concerns which standards projects should begin. Drafting and adoption would follow separately."
+      ],
+      "source": {
+        "name": "Ministry of Industry and Information Technology",
+        "type": "Government consultation notice",
+        "url": "https://wap.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2026/art_e6808e5ec55a46578b6992e7836c4e78.html",
+        "language": "Chinese",
+        "published": "2026-12-02"
+      },
+      "additionalSource": {
+        "name": "Xinhua / China Financial Information Network",
+        "url": "https://www.cnfin.com/hg-lb/detail/20261202/4503625_1.html"
+      },
+      "image": {
+        "src": "assets/robotics-editorial.svg",
+        "alt": "Illustration of a humanoid robot on a platform beside abstract buildings",
+        "caption": "SuperRobots editorial illustration of a humanoid robot.",
+        "credit": "SuperRobots",
+        "creditUrl": "https://superrobots.org/",
+        "sourceUrl": "https://superrobots.org/assets/robotics-editorial.svg",
+        "width": 900,
+        "height": 520,
+        "fit": "contain"
+      }
+    },
     {
       "id": "xpeng-iron-retail-training",
       "category": "Humanoids",
