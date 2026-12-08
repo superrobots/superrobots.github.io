@@ -80,6 +80,9 @@
     </url>
     <url><loc>https://superrobots.org/robotics-lab-packages.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://superrobots.org/learn.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://superrobots.org/news/chengdu-honghu-ii.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://superrobots.org/news/d-robotics-xuri-7-chip-plans.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://superrobots.org/news/maanshan-robotics-worksite-challenge.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
     <url><loc>https://superrobots.org/news/maoming-robot-training-data.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
     <url><loc>https://superrobots.org/news/xiaomi-robotics-u1.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
     <url><loc>https://superrobots.org/news/miit-humanoid-standards-consultation.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
