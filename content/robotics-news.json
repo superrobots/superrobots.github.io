@@ -1,7 +1,113 @@
 {
-  "editionDate": "2026-12-04",
-  "featuredId": "xiaomi-robotics-u1",
+  "editionDate": "2026-12-07",
+  "featuredId": "chengdu-honghu-ii",
   "stories": [
+    {
+      "id": "chengdu-honghu-ii",
+      "category": "Humanoids",
+      "location": "Chengdu",
+      "date": "2026-12-07",
+      "dateLabel": "Announced",
+      "briefPublished": "2026-12-07",
+      "title": "Chengdu unveils Honghu II for moving heavy parts",
+      "summary": "The Chengdu Humanoid Robot Innovation Center says its 2.05-meter biped is designed to lift more than 50 kilograms for warehouse and factory tasks.",
+      "paragraphs": [
+        "The Chengdu Humanoid Robot Innovation Center announced Honghu II on December 7. Sichuan Online reported that the center designed the robot to move large materials and load heavy parts in factories and warehouses.",
+        "The center lists the robot’s weight at 100 kilograms and says its hands include tactile sensors. The sensors are intended to help the robot detect light contact while handling objects.",
+        "The published figures come from the developer. The reports give no independent payload test or sustained operating results from a factory."
+      ],
+      "source": {
+        "name": "Sichuan Online",
+        "type": "Chinese news report",
+        "url": "https://sichuan.scol.com.cn/ggxw/202612/83369959.html",
+        "language": "Chinese",
+        "published": "2026-12-07"
+      },
+      "additionalSource": {
+        "name": "IT Home",
+        "url": "https://www.ithome.com/1/037/853.htm"
+      },
+      "image": {
+        "src": "assets/robotics-editorial.svg",
+        "alt": "Illustration of a humanoid robot on a platform beside abstract buildings",
+        "caption": "SuperRobots editorial illustration of a humanoid robot.",
+        "credit": "SuperRobots",
+        "creditUrl": "https://superrobots.org/",
+        "sourceUrl": "https://superrobots.org/assets/robotics-editorial.svg",
+        "width": 900,
+        "height": 520,
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "d-robotics-xuri-7-chip-plans",
+      "category": "Industry",
+      "location": "Shanghai",
+      "date": "2026-12-07",
+      "dateLabel": "Announced",
+      "briefPublished": "2026-12-07",
+      "title": "D-Robotics plans three Xuri 7 chips for early 2027",
+      "summary": "The Chinese chip designer says the three models will share a neural processing architecture and offer different levels of computing power for robots and other devices.",
+      "paragraphs": [
+        "D-Robotics CEO Wang Cong said at the company’s December 7 developer conference that three Xuri 7 chips are planned for the first half of 2027. Securities Times reported the product announcement, and The Paper reported that the chips will share the same neural processing architecture.",
+        "Wang said the company also plans to update its software platform, including better integration between embedded software, drivers, and algorithm development tools."
+      ],
+      "source": {
+        "name": "Securities Times",
+        "type": "Chinese conference report",
+        "url": "https://www.stcn.com/article/detail/4369171.html",
+        "language": "Chinese",
+        "published": "2026-12-07"
+      },
+      "additionalSource": {
+        "name": "The Paper",
+        "url": "https://m.thepaper.cn/expressNews?contId=34369811&startTime=1796635140867"
+      },
+      "image": {
+        "src": "assets/robotics-editorial.svg",
+        "alt": "Illustration of a humanoid robot on a platform beside abstract buildings",
+        "caption": "SuperRobots editorial illustration of a humanoid robot.",
+        "credit": "SuperRobots",
+        "creditUrl": "https://superrobots.org/",
+        "sourceUrl": "https://superrobots.org/assets/robotics-editorial.svg",
+        "width": 900,
+        "height": 520,
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "maanshan-robotics-worksite-challenge",
+      "category": "Real-world robots",
+      "location": "Ma’anshan, Anhui",
+      "date": "2026-12-05",
+      "dateLabel": "Opened",
+      "briefPublished": "2026-12-07",
+      "title": "Ma’anshan robot challenge puts parcel sorting and factory loading to the test",
+      "summary": "A December 5–6 competition paired simulated workstations with earlier trials at operating sites, including a postal sorting center and a factory.",
+      "paragraphs": [
+        "The Ma’anshan robotics challenge opened on December 5 with events in logistics, manufacturing, service, safety, and sports. A Securities Times reporter on site described simulated workstations at the exhibition center and earlier tests at workplaces.",
+        "At the local postal center, the event reported a peak sorting rate above 1,100 items per hour. At a precision manufacturing plant, the best loading and unloading result was 21 complete cycles per hour.",
+        "Those figures describe individual event results. At the exhibition center, the reporter saw tasks that needed repeated attempts or adjustments by staff, illustrating the gap between completing a task and repeating it reliably."
+      ],
+      "source": {
+        "name": "Securities Times",
+        "type": "Chinese on-site reporting",
+        "url": "https://www.stcn.com/article/detail/4368277.html",
+        "language": "Chinese",
+        "published": "2026-12-05"
+      },
+      "image": {
+        "src": "assets/robotics-editorial.svg",
+        "alt": "Illustration of a humanoid robot on a platform beside abstract buildings",
+        "caption": "SuperRobots editorial illustration of a humanoid robot.",
+        "credit": "SuperRobots",
+        "creditUrl": "https://superrobots.org/",
+        "sourceUrl": "https://superrobots.org/assets/robotics-editorial.svg",
+        "width": 900,
+        "height": 520,
+        "fit": "contain"
+      }
+    },
     {
       "id": "maoming-robot-training-data",
       "category": "Real-world robots",
