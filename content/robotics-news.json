@@ -1,7 +1,110 @@
 {
-  "editionDate": "2026-12-07",
-  "featuredId": "chengdu-honghu-ii",
+  "editionDate": "2026-12-14",
+  "featuredId": "voyah-xiaolan-chassis-inspection",
   "stories": [
+    {
+      "id": "voyah-xiaolan-chassis-inspection",
+      "category": "Real-world robots",
+      "location": "Wuhan",
+      "date": "2026-12-12",
+      "dateLabel": "Reported",
+      "briefPublished": "2026-12-14",
+      "title": "Voyah puts a wheeled robot to work inspecting chassis bolts",
+      "summary": "At Voyah’s Wuhan assembly plant, a mobile robot called Xiaolan rolls under cars and photographs bolts for inspection.",
+      "paragraphs": [
+        "Changjiang Daily reported that Xiaolan entered service this month following on-site testing. A reporter watched it move under a Voyah Dreamer, light the underside with lamps mounted on its arms, and send camera images to a system that displays the inspection results for staff.",
+        "The line builds several vehicle models, so the robot has to inspect different bolt positions. A Voyah engineer told the newspaper that the system identifies the vehicle model, then works out where to drive and where to take its pictures.",
+        "The paper reported that the observed inspection took just over 40 seconds. The station allows 87 seconds per vehicle. The timing describes the inspection at that station."
+      ],
+      "source": {
+        "name": "Changjiang Daily",
+        "type": "Chinese on-site reporting",
+        "url": "https://cjweek.cjn.cn/html/2026-12/12/content_151729_4101646.htm",
+        "language": "Chinese",
+        "published": "2026-12-12"
+      },
+      "image": {
+        "src": "assets/robotics-editorial.svg",
+        "alt": "Illustration of a humanoid robot on a platform beside abstract buildings",
+        "caption": "SuperRobots editorial illustration of a humanoid robot.",
+        "credit": "SuperRobots",
+        "creditUrl": "https://superrobots.org/",
+        "sourceUrl": "https://superrobots.org/assets/robotics-editorial.svg",
+        "width": 900,
+        "height": 520,
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "unitree-robotskills",
+      "category": "Embodied AI",
+      "location": "China",
+      "date": "2026-12-11",
+      "dateLabel": "Released",
+      "briefPublished": "2026-12-14",
+      "title": "Unitree releases an open-source library of robot skills",
+      "summary": "Unitree RobotSkills pairs instructions for AI agents with code for supported robots. The company demonstrated painting, board games, and sorting objects.",
+      "paragraphs": [
+        "Unitree released RobotSkills on December 11 under the Apache 2.0 license. The library includes instructions and code for tasks on supported robot models, including the R1-D and G1-D.",
+        "Unitree says developers can reuse the published skills without training a new model for each task. The documentation lists supported robot and model combinations and includes setup and calibration instructions.",
+        "Unitree says it sped up the demo footage and removed some of the wait for model responses and network requests. The edited clips show the steps without conveying how long the full task took."
+      ],
+      "source": {
+        "name": "IT Home",
+        "type": "Chinese technology report",
+        "url": "https://m.ithome.com/mip/html/1040732.htm",
+        "language": "Chinese",
+        "published": "2026-12-11"
+      },
+      "additionalSource": {
+        "name": "Unitree RobotSkills documentation",
+        "url": "https://github.com/unitreerobotics/unitree_robotskills/blob/main/README.zh.md"
+      },
+      "image": {
+        "src": "assets/robotics-editorial.svg",
+        "alt": "Illustration of a humanoid robot on a platform beside abstract buildings",
+        "caption": "SuperRobots editorial illustration of a humanoid robot.",
+        "credit": "SuperRobots",
+        "creditUrl": "https://superrobots.org/",
+        "sourceUrl": "https://superrobots.org/assets/robotics-editorial.svg",
+        "width": 900,
+        "height": 520,
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "agibot-genie-g2-chip-trays",
+      "category": "Real-world robots",
+      "location": "Nanjing",
+      "date": "2026-12-08",
+      "dateLabel": "Announced",
+      "briefPublished": "2026-12-14",
+      "title": "AGIBOT says its G2 robots are handling chip trays on a Nanjing test line",
+      "summary": "AGIBOT says its first group of Genie G2 robots is loading and unloading trays at Huatian Technology’s chip-testing plant.",
+      "paragraphs": [
+        "AGIBOT announced on December 8 that Genie G2 robots had joined a chip-testing line at Huatian Technology’s Nanjing factory. The company says the robots load trays of chips for testing, supply empty trays, and remove trays after the test equipment has finished.",
+        "AGIBOT says separate guided vehicles move racks to and from the stations. Scheduling software connects the vehicles and G2 robots with the factory’s existing production system.",
+        "The company reports a cycle time of 25 seconds or less for picking up and placing one stack of trays."
+      ],
+      "source": {
+        "name": "AGIBOT",
+        "type": "Company announcement",
+        "url": "https://www.agibot.com.cn/news/company/article-nbf38d",
+        "language": "Chinese",
+        "published": "2026-12-08"
+      },
+      "image": {
+        "src": "assets/robotics-editorial.svg",
+        "alt": "Illustration of a humanoid robot on a platform beside abstract buildings",
+        "caption": "SuperRobots editorial illustration of a humanoid robot.",
+        "credit": "SuperRobots",
+        "creditUrl": "https://superrobots.org/",
+        "sourceUrl": "https://superrobots.org/assets/robotics-editorial.svg",
+        "width": 900,
+        "height": 520,
+        "fit": "contain"
+      }
+    },
     {
       "id": "chengdu-honghu-ii",
       "category": "Humanoids",
